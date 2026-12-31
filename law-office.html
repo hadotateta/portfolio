@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتب النور للمحاماة والاستشارات القانونية — نموذج تصميم</title>
+<style>
+:root{
+  --navy:#101b2d; --navy2:#1b2a44; --gold:#c9a227; --gold-soft:#e6c964;
+  --sand:#f7f5f0; --ink:#182235; --muted:#6b7788; --line:#e6e2d8; --white:#fff;
+  --radius:16px; --shadow:0 14px 40px rgba(16,27,45,.10); --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.75}
+img{max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.demo-bar{position:sticky;top:0;z-index:80;background:#f4c430;color:#3a2c00;text-align:center;font-weight:800;font-size:13px;padding:9px 12px}
+header{position:sticky;top:36px;z-index:60;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.logo{display:flex;align-items:center;gap:11px;font-weight:800;font-size:18px;color:var(--navy)}
+.logo-mark{width:40px;height:40px;border-radius:11px;background:linear-gradient(150deg,var(--navy),var(--navy2));display:grid;place-items:center;color:var(--gold-soft);font-size:18px}
+.logo small{display:block;font-size:11px;color:var(--muted);font-weight:600}
+.menu{display:flex;gap:24px;font-size:15px;font-weight:600;color:#3d4a5c}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:10px;font-weight:800;font-size:15px;border:0;cursor:pointer}
+.btn-gold{background:var(--gold);color:#221a00}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)}
+.hero{background:
+  radial-gradient(900px 480px at 85% -10%, rgba(201,162,39,.28), transparent 62%),
+  linear-gradient(155deg,#0d1728 0%,#101b2d 50%,#1b2a44 100%);
+  color:#fff;padding:76px 0 84px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.pill{display:inline-block;background:rgba(201,162,39,.18);border:1px solid rgba(201,162,39,.5);color:#f0d98a;padding:7px 15px;border-radius:999px;font-size:13px;font-weight:700;margin-bottom:18px}
+h1{font-size:46px;line-height:1.25;margin:0 0 18px;letter-spacing:-.6px}
+h1 em{font-style:normal;color:var(--gold-soft)}
+.hero p{color:#c3ccdb;font-size:17px;margin:0 0 28px;max-width:520px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.card{background:linear-gradient(170deg,#fff,#faf8f3);border-radius:20px;padding:24px;color:var(--ink);box-shadow:0 26px 60px rgba(3,10,20,.45)}
+.card h3{margin:0 0 6px;font-size:17px;color:var(--navy)}
+.card p.hint{margin:0 0 16px;font-size:13px;color:var(--muted)}
+.field{margin-bottom:10px}
+.field label{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-bottom:5px}
+.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 13px;font-size:14px;font-family:inherit;background:#fff;color:#8b95a5}
+.card .btn-gold{width:100%;justify-content:center;opacity:.6;cursor:not-allowed}
+.note{font-size:12px;color:var(--muted);margin-top:10px;text-align:center}
+section{padding:72px 0}
+.eyebrow{color:var(--gold);font-weight:800;font-size:13px;letter-spacing:1px;margin-bottom:10px}
+h2{font-size:34px;margin:0 0 14px;color:var(--navy);letter-spacing:-.4px}
+.sub{color:var(--muted);max-width:620px;margin:0 0 38px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{background:var(--sand);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.svc .ico{width:44px;height:44px;border-radius:12px;background:#fff;display:grid;place-items:center;font-size:20px;margin-bottom:14px;box-shadow:var(--shadow)}
+.svc h3{margin:0 0 8px;font-size:17px;color:var(--navy)}
+.svc p{margin:0;color:var(--muted);font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;background:var(--navy);color:#fff;border-radius:22px;padding:34px}
+.stats div{text-align:center}
+.stats strong{display:block;font-size:30px;color:var(--gold-soft)}
+.stats span{font-size:13px;color:#a9b6c8}
+.foot-note{font-size:12px;color:var(--muted);margin-top:12px;text-align:center}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.about ul{margin:0;padding-inline-start:18px;color:#3d4a5c}
+.about li{margin-bottom:10px}
+.contact{background:var(--sand);border-top:1px solid var(--line)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.contact-line{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;font-weight:700;color:var(--navy)}
+.contact-line span{font-size:18px}
+footer{background:var(--navy);color:#9fb0c4;padding:34px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:900px){
+  .hero-grid,.about,.contact-grid{grid-template-columns:1fr}
+  .services,.stats{grid-template-columns:1fr}
+  .menu{display:none}
+  h1{font-size:34px}
+  h2{font-size:27px}
+  .nav{height:66px}
+  header{top:34px}
+}
+</style>
+</head>
+<body>
+<div class="demo-bar">نموذج تصميم — مكتب محاماة وهمي، مش شركة حقيقية · مفيش أي استشارة أو حجز فعلي</div>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo"><div class="logo-mark">⚖</div><div>مكتب النور<small>للمحاماة والاستشارات القانونية</small></div></div>
+    <nav class="menu"><a href="#services">الخدمات</a><a href="#about">عن المكتب</a><a href="#contact">اتصل</a></nav>
+    <button class="btn btn-gold">اطلب استشارة</button>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="pill">استشارات قانونية للشركات والأفراد</div>
+      <h1>حقك يبدأ من <em>استشارة صح</em></h1>
+      <p>مكتب متخصص في قضايا الشركات والعقارات والأحوال الشخصية، بفريق بيشرح الموقف القانوني بلغة واضحة قبل أي خطوة.</p>
+      <div class="hero-cta">
+        <button class="btn btn-gold">احجز استشارة</button>
+        <a class="btn btn-ghost" href="#services">الخدمات</a>
+      </div>
+    </div>
+    <div class="card">
+      <h3>احجز استشارة</h3>
+      <p class="hint">ده نموذج للتصميم — الحجز مش شغال</p>
+      <div class="field"><label>الاسم</label><input placeholder="اسمك" disabled></div>
+      <div class="field"><label>نوع الاستشارة</label><input placeholder="شركات / عقارات / أحوال شخصية" disabled></div>
+      <div class="field"><label>رقم الموبايل</label><input placeholder="01X XXXX XXXX" disabled></div>
+      <button class="btn btn-gold">اطلب الاستشارة</button>
+      <div class="note">ده نموذج تصميم — مفيش إرسال ولا حجز فعلي</div>
+    </div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">خدماتنا</div>
+    <h2>بنشتغل على الملف من أوله لآخره</h2>
+    <p class="sub">كل خدمة ليها مسار واضح: قراءة المستندات، خطة عمل، وبعدين تنفيذ مع متابعة.</p>
+    <div class="services">
+      <div class="svc"><div class="ico">🏢</div><h3>قانون الشركات</h3><p>تأسيس، عقود شركاء، مراجعة اتفاقيات، وتسويات تجارية.</p></div>
+      <div class="svc"><div class="ico">🏠</div><h3>العقارات</h3><p>مراجعة عقود بيع وإيجار، ونزاعات الملكية والحصص.</p></div>
+      <div class="svc"><div class="ico">👨‍👩‍👧</div><h3>أحوال شخصية</h3><p>استشارات أسرية وميراث مع شرح واضح للخطوات والمدة.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="stats">
+      <div><strong>18*</strong><span>سنة خبرة</span></div>
+      <div><strong>+640*</strong><span>ملف تم</span></div>
+      <div><strong>4.9★*</strong><span>تقييم العملاء</span></div>
+    </div>
+    <div class="foot-note">* أرقام توضيحية — أمثلة للتصميم، مش بيانات حقيقية.</div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <div class="eyebrow">عن المكتب</div>
+      <h2>شرح واضح قبل أي إجراء</h2>
+      <p class="sub">العميل بيعرف موقفه القانوني، احتماليات الملف، والتكلفة المتوقعة، قبل ما يبدأ.</p>
+    </div>
+    <div>
+      <ul>
+        <li>قراءة أولية للمستندات في أول لقاء.</li>
+        <li>خطة مكتوبة بالخطوات والمدة المتوقعة.</li>
+        <li>متابعة دورية على واتساب أو إيميل.</li>
+        <li>مصاريف واضحة من غير مفاجآت.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <div class="eyebrow">تواصل</div>
+      <h2>ابعتلنا المستندات</h2>
+      <p class="sub">ابعت ملخص الملف، وهنرد عليك بموعد مناسب.</p>
+      <div class="contact-line"><span>✉️</span> contact@example-law.com <em style="font-weight:600;color:#8b95a5;font-size:12px">(بريد وهمي للتصميم)</em></div>
+      <div class="contact-line"><span>📍</span> المهندسين، الجيزة <em style="font-weight:600;color:#8b95a5;font-size:12px">(عنوان توضيحي)</em></div>
+      <div class="contact-line"><span>🕘</span> السبت – الخميس، 10 ص – 6 م</div>
+    </div>
+    <div>
+      <div class="card" style="box-shadow:var(--shadow)">
+        <h3>أول لقاء</h3>
+        <p class="hint">ده نموذج للتصميم — مش شغال</p>
+        <div class="field"><label>الاسم</label><input placeholder="اسمك" disabled></div>
+        <div class="field"><label>ملخص الملف</label><textarea rows="3" placeholder="اكتب سطرين" disabled></textarea></div>
+        <button class="btn btn-gold">إرسال</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><div>© مكتب النور — نموذج تصميم وهمي</div><div>التصميم بواسطة محمد معروف</div></div>
+</footer>
+</body>
+</html>
